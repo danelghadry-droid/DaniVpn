@@ -1,0 +1,22 @@
+{
+  "updated_at": "2026-12-09",
+  "announcement": "سرورهای رایگان روزانه بروزرسانی شدند",
+  "servers": [
+    {
+      "id": "de-1",
+      "name": "Germany Free #1",
+      "country": "DE",
+      "ping": 78,
+      "protocol": "vless",
+      "config": "vless://UUID@SERVER_IP:443?encryption=none&security=tls&type=ws#DaniVpn-DE1"
+    },
+    {
+      "id": "nl-1",
+      "name": "Netherlands Free #2",
+      "country": "NL",
+      "ping": 92,
+      "protocol": "vless",
+      "config": "vless://UUID@SERVER_IP:443?encryption=none&security=tls&type=ws#DaniVpn-NL1"
+    }
+  ]
+}
