@@ -18,24 +18,12 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-          cache: 'gradle'
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Create local.properties if missing
-        run: |
-          if [ ! -f local.properties ]; then
-            echo "sdk.dir=$ANDROID_HOME" > local.properties
-          fi
 
       - name: Build APK
-        env:
-          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx2560m -Dfile.encoding=UTF-8"
         run: |
           chmod +x ./gradlew
           sed -i 's/\r$//' ./gradlew
-          ./gradlew assembleDebug --no-daemon --stacktrace
+          ./gradlew assembleDebug --no-daemon
 
       - name: Upload APK
         if: success()
